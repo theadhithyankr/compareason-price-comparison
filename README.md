@@ -10,6 +10,7 @@ Run the API from the repository root in an activated Python virtual environment:
 
 ```sh
 python -m pip install -r requirements.txt
+python -m playwright install chromium
 cd backend
 python -m uvicorn main:app --reload
 ```
